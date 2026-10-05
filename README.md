@@ -17,18 +17,18 @@ The application is designed so that each developer can clone the repository and 
    
 ## Required Software
 
-### - Git
+###  Git
 ```bash
 sudo yum install git -y
 ```
-### - Docker
+###  Docker
 ```bash
 sudo yum install docker -y
 sudo syatemctl start docker
 sudo systemctl enable docker
 sudo systemctl status docker 
 ```
-### - Docker Compose
+###  Docker Compose
 
 ```bash
 sudo mkdir -p /usr/libexec/docker/cli-plugins
@@ -42,7 +42,7 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 docker-compose version
 ```
 
-### - Docker Buildx
+###  Docker Buildx
 ```bash
 mkdir -p ~/.docker/cli-plugins && \
 curl -SL https://github.com/docker/buildx/releases/download/v0.17.0/buildx-v0.17.0.linux-$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/') \
